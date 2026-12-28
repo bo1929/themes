@@ -1,4 +1,3 @@
-# gruvbox light, medium paper (#fbf1c7) with fg0 ink (#282828).
 [colors.primary]
 background = "0xfbf1c7"
 foreground = "0x282828"

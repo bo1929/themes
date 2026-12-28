@@ -1,4 +1,3 @@
-# solarized dark — converted from alacritty/colorschemes/solarized_dark.yaml
 [colors.primary]
 background = "0x002b36"
 foreground = "0x839496"

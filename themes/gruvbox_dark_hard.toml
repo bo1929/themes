@@ -1,5 +1,3 @@
-# gruvbox dark (hard) — bg matches vim's g:gruvbox_contrast_dark='hard' (#1d2021).
-# Ink is fg0 (#fbf1c7) for a bit more contrast than default fg1 (#ebdbb2).
 [colors.primary]
 background = "0x1d2021"
 foreground = "0xfbf1c7"
